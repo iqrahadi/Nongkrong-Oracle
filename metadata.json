@@ -1,0 +1,7 @@
+{
+  "name": "Nongkrong Oracle",
+  "description": "A fun prediction platform for social gatherings. Predict your career in 2026 or decide if you should resign using AI magic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
